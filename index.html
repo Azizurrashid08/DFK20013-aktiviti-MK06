@@ -123,18 +123,6 @@
 
 </div>
 
-
-</div>
-            <div class="col-12 col-md-4">
-                <button type="submit"
-                    class="btn btn-search btn-lg w-100">
-                    Search Record
-                </button>
-            </div>
-
-        </form>
-    </div>
-
     <!-- Student Table -->
     <div class="record-box">
 
@@ -142,7 +130,9 @@
 
         <div class="table-responsive">
 
-            <table class="table table-hover table-striped">
+            
+        <table id="studentTable" class="table table-hover table-striped text-nowrap">
+
 
                 <thead>
                     <tr>
@@ -154,7 +144,7 @@
                     </tr>
                 </thead>
 
-                <tbody id="studentTable">
+            </tbody id="studentTable">
 
                     <tr>
                         <td>1</td>
@@ -188,7 +178,7 @@
 
                 </tbody>
 
-            <table class="table table-bordered table-hover text-nowrap"></table>
+            </table>
 
         </div>
     </div>
@@ -200,6 +190,7 @@
     // Student search function
 
     document.getElementById("searchForm").addEventListener("submit", function(event) {
+
 
         event.preventDefault();
 
