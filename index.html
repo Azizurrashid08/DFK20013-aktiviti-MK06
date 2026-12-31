@@ -60,6 +60,11 @@
     </style>
 </head>
 
+
+<body>
+
+<div class="container main-box">
+
 <!-- Download Assignment Section -->
 <div class="record-box mt-4">
 
@@ -74,17 +79,11 @@
     <a href="assignments/DFK20013_MK06_Latihan_Formatif_Azizurrashid.docx"
        class="btn btn-primary"
        download>
-
         Download MK06 Assignment
-
     </a>
 
 </div>
 
-
-<body>
-
-<div class="container main-box">
 
     <!-- Header -->
     <div class="header-box">
@@ -93,20 +92,39 @@
     </div>
 
     <!-- Search Form -->
-    <div class="search-box">
+   
+<!-- Search Form -->
+<div class="search-box">
 
-        <h5 class="mb-3">Search Student Record</h5>
+    <h5 class="mb-3">Search Student Record</h5>
 
-        <form id="searchForm" class="row g-3">
+    <form id="searchForm" class="row g-3">
 
-            <div class="col-12 col-md-8">
+        <div class="col-12 col-md-8">
+            <div class="input-group">
+                <span class="input-group-text bg-light">&#128269;</span>
+
                 <input
                     type="text"
                     id="searchInput"
                     class="form-control form-control-lg"
                     placeholder="Enter student name or registration number">
             </div>
+        </div>
 
+        <div class="col-12 col-md-4">
+            <button type="submit"
+                class="btn btn-search btn-lg w-100">
+                Search Record
+            </button>
+        </div>
+
+    </form>
+
+</div>
+
+
+</div>
             <div class="col-12 col-md-4">
                 <button type="submit"
                     class="btn btn-search btn-lg w-100">
@@ -170,7 +188,7 @@
 
                 </tbody>
 
-            </table>
+            <table class="table table-bordered table-hover text-nowrap"></table>
 
         </div>
     </div>
